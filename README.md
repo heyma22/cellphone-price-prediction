@@ -22,6 +22,10 @@ This is Project 1 of my 5 DataMites Data Science projects.
 | Random Forest | 88.00% | 88.50% |
 | Decision Tree | 83.00% | 86.75% |
 
+![Model comparison](images/model-comparison.png)
+![Confusion matrix](images/confusion-matrix.png)
+![Feature importance](images/feature-importance.png)
+
 ## Key learnings
 
 - **RAM is the most important feature** for predicting phone price (importance 0.419), followed by battery power (0.122) and screen size.
